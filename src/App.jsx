@@ -1,15 +1,17 @@
-import LounchingBlog from './LounchingBlog'
-import Navbar from './navbar'
-import Footer from './footer'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import Navbar from "./navbar";
+import Signin from "./Signin";
 
 const App = () => {
   return (
-    <div>
-        <Navbar />
-        <LounchingBlog/>
-        <Footer />
-    </div>
-  )
-}
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Navbar />} />
+        <Route path="/Signin" element={<Signin />} />
+      </Routes>
+    </BrowserRouter>
+  );
+};
 
-export default App
+export default App;
